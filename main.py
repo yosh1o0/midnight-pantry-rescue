@@ -20,7 +20,8 @@ and crisp at the edges.
 4. Stir in peas, lemon, honey; toss 1 min to glaze.
 5. Off heat, add cheese or tahini. Eat from the pan.
 Pro tip: dry chickpeas + hot uncrowded pan = crunch; wet ones only
-steam. Ratio: 5 rice : 4 chickpeas : 1 oil.
+steam. Taste before serving - a pinch more salt or lemon wakes it up.
+Ratio: 5 rice : 4 chickpeas : 1 oil.
 """
 
 
